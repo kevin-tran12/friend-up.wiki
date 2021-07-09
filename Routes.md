@@ -1,10 +1,14 @@
 # backend routes
- * GET/POST/UPDATE/DELETE /api/events/{id}*
- * GET/POST/UPDATE/DELETE /api/users/{id}*
+ * GET/POST/UPDATE/DELETE /api/events/{id}
+ * GET/POST/UPDATE/DELETE /api/users/{id}
  * GET/POST/UPDATE/DELETE /api/reviews/{id}*
  * GET/POST/DELETE /api/follow
+ * GET/POST/DELETE /api/reserves
 
 # frontend routes
- * / ## shows all following and events
- * /user/id ## shows the user's review and reviews of them
- * /events/id ## descriptions and ability to reserve event/ review the user 
+ * / 
+ * /user/id 
+ * /events/id
+ * /login
+ * /signup
+ * /users
